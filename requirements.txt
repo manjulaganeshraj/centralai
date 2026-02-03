@@ -1,0 +1,7 @@
+openai>=1.0.0
+numpy
+tiktoken
+pypdf
+fastapi
+uvicorn
+python-multipart
